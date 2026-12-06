@@ -1,19 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Pawan%20Kumar&fontSize=48&fontColor=ffffff&animation=twinkling" width="100%" alt="Pawan Kumar" />
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Pawan Kumar</h1>
 
-<div align="center">
-
-BCA student from New Delhi. I build web apps with Django and React, and lately I've been spending a lot of time on AI projects.
-I'm looking for internships and people to build things with.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawanriko/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/pawanriko/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/zecxoff)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawanriko@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-B31B1B?style=for-the-badge)](https://pawanriko.github.io/portfolio/portfolio/Pawan_Kumar_Resume.pdf)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+(Django+%2B+React);AI+Agent+Builder;BCA+Student+%40+IITM+Janakpuri;Open+to+Internships" alt="Typing animation" />
-
-</div>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ---
 
