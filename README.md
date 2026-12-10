@@ -16,37 +16,31 @@
 - [Resume (PDF)](https://pawanriko.github.io/portfolio/portfolio/Pawan_Kumar_Resume.pdf) — my one-page resume, download it
 - [Portfolio](https://pawanriko.github.io/portfolio/portfolio/) — my site, the cinematic one
 - [HireSense AI](https://hiresense-ai-s8ih.onrender.com) — interview prep for candidates, running on Render
-- [Kai-AI](https://kai-ai.antideploy.app) — my personal AI assistant, live
+- [Kai-AI](https://kai-ai-02i0.onrender.com) — my personal AI assistant, live
+- [Growly](https://growly-seven-pi.vercel.app) — my habit tracker garden, live
+- [Personal Finance Dashboard](https://personal-finance-dashboard-who1.onrender.com) — my finance dashboard, live on Render
 - [DSA Visualizer](https://pawanriko.github.io/DSA-Visualizer/) — data structures and sorting, animated step by step
 - [Student Management System](https://pawanriko.github.io/Student-Management-System/) — my C++ console project, with a web face on it now
-
-## Projects I actually maintain
-
-| Project | What it is | Tech |
-|---|---|---|
-| [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
-| [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, SQLite |
-| [Portfolio](https://github.com/pawanriko/portfolio) | My portfolio website | HTML, CSS, JavaScript |
-| [Mini-Projects](https://github.com/pawanriko/mini-project) | Small stuff from when I was learning: DSA Visualizer, Student Management System, To-Do App, Digital Clock | HTML, CSS, JavaScript, C++ |
-| [Python](https://github.com/pawanriko/Python) | My Python notes and practice files, module by module as I learn | Python |
-| [LeetCode Solutions](https://github.com/pawanriko/LeetcodeProblemSolved) | My LeetCode solutions, synced through LeetHub | C++ |
 
 ## Tech stack
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,django,react,js,html,css,cpp,postgres,sqlite,git,github)](https://skillicons.dev)
+**Frontend**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=react,js,html,css)](https://skillicons.dev)
+
+**Backend**
+
+[![My Skills](https://skillicons.dev/icons?i=python,django,postgres,sqlite)](https://skillicons.dev)
+
+**Languages**
+
+[![My Skills](https://skillicons.dev/icons?i=python,cpp,js)](https://skillicons.dev)
+
+**Tools**
+
+[![My Skills](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
 
 </div>
 
@@ -81,5 +75,17 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawanriko/)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ZecxoF52633)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawanriko@gmail.com)
+
+## Projects I actually maintain
+
+| Project | What it is | Tech |
+|---|---|---|
+| [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
+| [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, SQLite |
+| [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
+| [Personal Finance Dashboard](https://github.com/pawanriko/personal-finance-dashboard) | Manual transaction entry, CSV import, budgets, goals and reports — [live app](https://personal-finance-dashboard-who1.onrender.com) | Django, React, PostgreSQL |
+| [ShortLink](https://github.com/pawanriko/ShortLink) | Expo + Django URL shortener with analytics — no live link yet | Django, Expo, React Native |
+| [Portfolio](https://github.com/pawanriko/portfolio) | My portfolio website | HTML, CSS, JavaScript |
+| [Mini-Projects](https://github.com/pawanriko/mini-project) | Small stuff from when I was learning: DSA Visualizer, Student Management System, To-Do App, Digital Clock | HTML, CSS, JavaScript, C++ |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" alt="" />
