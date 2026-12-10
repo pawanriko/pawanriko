@@ -22,6 +22,18 @@
 - [DSA Visualizer](https://pawanriko.github.io/DSA-Visualizer/) — data structures and sorting, animated step by step
 - [Student Management System](https://pawanriko.github.io/Student-Management-System/) — my C++ console project, with a web face on it now
 
+## Projects I actually maintain
+
+| Project | What it is | Tech |
+|---|---|---|
+| [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
+| [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, SQLite |
+| [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
+| [Personal Finance Dashboard](https://github.com/pawanriko/personal-finance-dashboard) | Manual transaction entry, CSV import, budgets, goals and reports — [live app](https://personal-finance-dashboard-who1.onrender.com) | Django, React, PostgreSQL |
+| [ShortLink](https://github.com/pawanriko/ShortLink) | Expo + Django URL shortener with analytics — no live link yet | Django, Expo, React Native |
+| [Portfolio](https://github.com/pawanriko/portfolio) | My portfolio website | HTML, CSS, JavaScript |
+| [Mini-Projects](https://github.com/pawanriko/mini-project) | Small stuff from when I was learning: DSA Visualizer, Student Management System, To-Do App, Digital Clock | HTML, CSS, JavaScript, C++ |
+
 ## Tech stack
 
 <div align="center">
@@ -75,17 +87,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawanriko/)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ZecxoF52633)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawanriko@gmail.com)
-
-## Projects I actually maintain
-
-| Project | What it is | Tech |
-|---|---|---|
-| [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
-| [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, SQLite |
-| [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
-| [Personal Finance Dashboard](https://github.com/pawanriko/personal-finance-dashboard) | Manual transaction entry, CSV import, budgets, goals and reports — [live app](https://personal-finance-dashboard-who1.onrender.com) | Django, React, PostgreSQL |
-| [ShortLink](https://github.com/pawanriko/ShortLink) | Expo + Django URL shortener with analytics — no live link yet | Django, Expo, React Native |
-| [Portfolio](https://github.com/pawanriko/portfolio) | My portfolio website | HTML, CSS, JavaScript |
-| [Mini-Projects](https://github.com/pawanriko/mini-project) | Small stuff from when I was learning: DSA Visualizer, Student Management System, To-Do App, Digital Clock | HTML, CSS, JavaScript, C++ |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" alt="" />
