@@ -19,6 +19,7 @@
 - [Kai-AI](https://kai-ai-02i0.onrender.com) — my personal AI assistant, live
 - [Growly](https://growly-seven-pi.vercel.app) — my habit tracker garden, live
 - [Personal Finance Dashboard](https://personal-finance-dashboard-who1.onrender.com) — my finance dashboard, live on Render
+- [Mood Journal](https://mood-journal-m5wq.onrender.com) — daily mood journal with 7 themes, live on Render
 - [DSA Visualizer](https://pawanriko.github.io/DSA-Visualizer/) — data structures and sorting, animated step by step
 - [Student Management System](https://pawanriko.github.io/Student-Management-System/) — my C++ console project, with a web face on it now
 
@@ -27,9 +28,14 @@
 | Project | What it is | Tech |
 |---|---|---|
 | [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
-| [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, SQLite |
+| [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, PostgreSQL |
 | [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
 | [Personal Finance Dashboard](https://github.com/pawanriko/personal-finance-dashboard) | Manual transaction entry, CSV import, budgets, goals and reports — [live app](https://personal-finance-dashboard-who1.onrender.com) | Django, React, PostgreSQL |
+| [Mood Journal](https://github.com/pawanriko/Mood-Journal) | Daily mood journal with a 7-theme picker — [live app](https://mood-journal-m5wq.onrender.com) | Django, React |
+| [VisionCut AI](https://github.com/pawanriko/ai-video-editor) | AI video editor for short-form clips, bring-your-own-keys | React, TypeScript, Python |
+| [NitroFury](https://github.com/pawanriko/NitroFury) | Browser Formula-style arcade racer — procedural cars, tracks and audio, no external assets | Three.js, Vite, JavaScript |
+| [Verdant Vale](https://github.com/pawanriko/verdant-vale) | Sky-inspired open-world game for Android — flight, realms, quests, day/night and weather | Three.js, Rapier, TypeScript |
+| [RikoVM](https://github.com/pawanriko/Riko-VM) | Simulated 16-bit CPU with 26 instructions and a debugger, 167 tests | Python |
 | [ShortLink](https://github.com/pawanriko/ShortLink) | Expo + Django URL shortener with analytics — no live link yet | Django, Expo, React Native |
 | [Portfolio](https://github.com/pawanriko/portfolio) | My portfolio website | HTML, CSS, JavaScript |
 | [Mini-Projects](https://github.com/pawanriko/mini-project) | Small stuff from when I was learning: DSA Visualizer, Student Management System, To-Do App, Digital Clock | HTML, CSS, JavaScript, C++ |
