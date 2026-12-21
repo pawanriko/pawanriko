@@ -4,6 +4,12 @@
 ---
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Pawan Kumar</h1>
 
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=pawanriko&label=Profile%20views&color=blue&style=flat)
+
+</div>
+
 ## About me
 
 - BCA student at IITM Janakpuri, New Delhi
