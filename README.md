@@ -4,11 +4,6 @@
 ---
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Pawan Kumar</h1>
 
-<div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=pawanriko&label=Profile%20views&color=blue&style=flat)
-
-</div>
 
 ## About me
 
@@ -99,5 +94,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawanriko/)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ZecxoF52633)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawanriko@gmail.com)
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=pawanriko&label=Profile%20views&color=blue&style=flat)
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" alt="" />
