@@ -33,7 +33,7 @@
 | [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
 | [Personal Finance Dashboard](https://github.com/pawanriko/personal-finance-dashboard) | Manual transaction entry, CSV import, budgets, goals and reports — [live app](https://personal-finance-dashboard-who1.onrender.com) | Django, React, PostgreSQL |
 | [Mood Journal](https://github.com/pawanriko/Mood-Journal) | Daily mood journal with a 7-theme picker — [live app](https://mood-journal-m5wq.onrender.com) | Django, React |
-| [VisionCut AI](https://github.com/pawanriko/ai-video-editor) | AI video editor for short-form clips, bring-your-own-keys | React, TypeScript, Python |
+| [VisionCut AI](https://github.com/pawanriko/visioncut-ai) | AI video editor for short-form clips, bring-your-own-keys | React, TypeScript, Python |
 | [NitroFury](https://github.com/pawanriko/NitroFury) | Browser Formula-style arcade racer — procedural cars, tracks and audio, no external assets | Three.js, Vite, JavaScript |
 | [Verdant Vale](https://github.com/pawanriko/verdant-vale) | Sky-inspired open-world game for Android — flight, realms, quests, day/night and weather | Three.js, Rapier, TypeScript |
 | [RikoVM](https://github.com/pawanriko/Riko-VM) | Simulated 16-bit CPU with 26 instructions and a debugger, 167 tests | Python |
