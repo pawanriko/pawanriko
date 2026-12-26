@@ -16,6 +16,7 @@
 
 - [Resume (PDF)](https://pawanriko.github.io/portfolio/portfolio/Pawan_Kumar_Resume.pdf) — my one-page resume, download it
 - [Portfolio](https://pawanriko.github.io/portfolio/portfolio/) — my site, the cinematic one
+- [Hivora](https://hivora.onrender.com) — my multi-user AI workflow workspace, live on Render
 - [HireSense AI](https://hiresense-ai-s8ih.onrender.com) — interview prep for candidates, running on Render
 - [Kai-AI](https://kai-ai-02i0.onrender.com) — my personal AI assistant, live
 - [Growly](https://growly-seven-pi.vercel.app) — my habit tracker garden, live
@@ -28,6 +29,7 @@
 
 | Project | What it is | Tech |
 |---|---|---|
+| [Hivora](https://github.com/pawanriko/hivora) | Multi-user AI workflow workspace: an orchestrator plans a goal, specialist agents work in parallel, and a reviewer checks the result — [live app](https://hivora.onrender.com) | Django, React, PostgreSQL |
 | [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
 | [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, PostgreSQL |
 | [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
