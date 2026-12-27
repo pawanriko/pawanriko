@@ -8,7 +8,7 @@
 ## About me
 
 - BCA student at IITM Janakpuri, New Delhi
-- Right now I'm mostly working on [HireSense AI](https://github.com/pawanriko/hiresense-ai) and [Kai-AI](https://github.com/pawanriko/Kai-AI)
+- Right now I'm mostly working on [Hivora](https://github.com/pawanriko/hivora), my multi-user AI workflow workspace
 - Learning full-stack development (Django + React) and DSA, side by side
 - Ask me about: working during the day, coding like Batman at night 🦇
 
@@ -30,7 +30,7 @@
 | Project | What it is | Tech |
 |---|---|---|
 | [Hivora](https://github.com/pawanriko/hivora) | Multi-user AI workflow workspace: an orchestrator plans a goal, specialist agents work in parallel, and a reviewer checks the result — [live app](https://hivora.onrender.com) | Django, React, PostgreSQL |
-| [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) (demo / demo1234) | Django, React, PostgreSQL, Groq/Gemini AI |
+| [HireSense AI](https://github.com/pawanriko/hiresense-ai) | Interview prep tool I built for candidates: check your resume's ATS score, match it against a job description with proof, practise mock interviews, track applications — [live demo](https://hiresense-ai-s8ih.onrender.com) | Django, React, PostgreSQL, Groq/Gemini AI |
 | [Kai-AI](https://github.com/pawanriko/Kai-AI) | My personal AI assistant. It can chat through 5 different AI providers (Groq, OpenRouter, NVIDIA, DeepSeek, Gemini), remembers things about me, and has an agent mode that uses tools plus a coding mode that edits files in a sandbox | Django, React, PostgreSQL |
 | [Growly](https://github.com/pawanriko/growly) | Habit tracker garden — every habit is a plant, completing habits grows 12 monthly gardens, streaks unlock plants — [live app](https://growly-seven-pi.vercel.app) | React, TypeScript, Django, Expo |
 | [Personal Finance Dashboard](https://github.com/pawanriko/personal-finance-dashboard) | Manual transaction entry, CSV import, budgets, goals and reports — [live app](https://personal-finance-dashboard-who1.onrender.com) | Django, React, PostgreSQL |
@@ -94,7 +94,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rikoshugishax11)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawanriko/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ZecxoF52633)
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ZecxoF52633)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawanriko@gmail.com)
 <div align="center">
 
