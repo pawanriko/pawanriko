@@ -39,7 +39,7 @@
 | [NitroFury](https://github.com/pawanriko/NitroFury) | Browser Formula-style arcade racer — procedural cars, tracks and audio, no external assets | Three.js, Vite, JavaScript |
 | [Verdant Vale](https://github.com/pawanriko/verdant-vale) | Sky-inspired open-world game for Android — flight, realms, quests, day/night and weather | Three.js, Rapier, TypeScript |
 | [RikoVM](https://github.com/pawanriko/Riko-VM) | Simulated 16-bit CPU with 26 instructions and a debugger, 167 tests | Python |
-| [ShortLink](https://github.com/pawanriko/ShortLink) | Expo + Django URL shortener with analytics — no live link yet | Django, Expo, React Native |
+| [ShortLink](https://github.com/pawanriko/ShortLink) | Expo + Django URL shortener with analytics — no live link yet | Django, Expo, React Native, TypeScript, PostgreSQL, Redis |
 | [Portfolio](https://github.com/pawanriko/portfolio) | My portfolio website | HTML, CSS, JavaScript |
 | [Mini-Projects](https://github.com/pawanriko/mini-project) | Small stuff from when I was learning: DSA Visualizer, Student Management System, To-Do App, Digital Clock | HTML, CSS, JavaScript, C++ |
 
